@@ -46,6 +46,7 @@ Each solved problem gets its own folder, named by question number, difficulty an
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/subhrajeetshaw008-bit/leetcode-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/subhrajeetshaw008-bit/leetcode-solutions/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3783-mirror-distance-of-an-integer](https://github.com/subhrajeetshaw008-bit/leetcode-solutions/tree/master/3783-mirror-distance-of-an-integer) |
+| [3894-traffic-signal-color](https://github.com/subhrajeetshaw008-bit/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 | [3945-digit-frequency-score](https://github.com/subhrajeetshaw008-bit/leetcode-solutions/tree/master/3945-digit-frequency-score) |
 ## Dynamic Programming
 |  |
@@ -149,6 +150,7 @@ Each solved problem gets its own folder, named by question number, difficulty an
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/subhrajeetshaw008-bit/leetcode-solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2409-count-days-spent-together](https://github.com/subhrajeetshaw008-bit/leetcode-solutions/tree/master/2409-count-days-spent-together) |
 | [3280-convert-date-to-binary](https://github.com/subhrajeetshaw008-bit/leetcode-solutions/tree/master/3280-convert-date-to-binary) |
+| [3894-traffic-signal-color](https://github.com/subhrajeetshaw008-bit/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Geometry
 |  |
 | ------- |
@@ -163,6 +165,7 @@ Each solved problem gets its own folder, named by question number, difficulty an
 | [1688-count-of-matches-in-tournament](https://github.com/subhrajeetshaw008-bit/leetcode-solutions/tree/master/1688-count-of-matches-in-tournament) |
 | [1920-build-array-from-permutation](https://github.com/subhrajeetshaw008-bit/leetcode-solutions/tree/master/1920-build-array-from-permutation) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/subhrajeetshaw008-bit/leetcode-solutions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
+| [3894-traffic-signal-color](https://github.com/subhrajeetshaw008-bit/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/subhrajeetshaw008-bit/leetcode-solutions/tree/master/3925-concatenate-array-with-reverse) |
 ## Greedy
 |  |
